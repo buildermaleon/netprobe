@@ -1,0 +1,16 @@
+[package]
+name = "netprobe"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+dns-lookup = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+reqwest = { version = "0.13.2", features = ["blocking"] }
+
+[[bin]]
+name = "netprobe"
+path = "src/main.rs"
